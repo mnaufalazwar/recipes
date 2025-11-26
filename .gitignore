@@ -1,2 +1,4 @@
 creds/*
 !creds/connection.sh
+*.md
+!*.md
